@@ -1,0 +1,29 @@
+# Zsh
+.zsh_history
+.zcompdump*
+.zsh_sessions/
+
+# Vim/Neovim
+.viminfo
+*.swp
+*.swo
+.config/nvim/plugin/
+.config/nvim/.luarc.json
+
+# Compiled / cache
+__pycache__/
+*.pyc
+.cache/
+*.zwc
+
+# Secrets / credentials
+.npmrc
+.secret
+.claude.json
+.config/mcp/
+
+# Backups
+*.bak
+
+# OS
+.DS_Store

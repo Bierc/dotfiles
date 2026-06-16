@@ -1,0 +1,7 @@
+#!/bin/bash
+
+if pgrep -x gsimplecal >/dev/null; then
+    pkill gsimplecal
+else
+    gsimplecal &
+fi

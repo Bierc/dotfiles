@@ -1,0 +1,49 @@
+# WM and bar
+i3
+polybar
+rofi
+
+# Terminal
+# Requires PPA: sudo add-apt-repository ppa:aslatter/ppa
+alacritty
+
+# Editor
+# Requires PPA: sudo add-apt-repository ppa:neovim-ppa/unstable
+neovim
+
+# Shell
+zsh
+
+# Display / monitors
+autorandr
+arandr
+
+# Session utilities
+xss-lock
+i3lock
+xfce4-session
+dex
+
+# System tray
+network-manager-gnome
+
+# Media controls
+playerctl
+
+# Screenshot
+flameshot
+
+# File manager
+thunar
+
+# Polybar modules
+gsimplecal
+pavucontrol
+
+# GTK theme tool
+lxappearance
+
+# Terminal utilities
+btop
+neofetch
+tmux
